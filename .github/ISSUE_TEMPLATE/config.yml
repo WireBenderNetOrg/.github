@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: A security problem
+    url: https://github.com/WireBenderNetOrg/wire-bender/blob/main/SECURITY.md
+    about: Please report it privately, as the security policy says.
+  - name: A question about the hosted service at wirebender.net
+    url: mailto:support@wirebender.net
+    about: Your account, your boards on wirebender.net, or anything that is not about the code.

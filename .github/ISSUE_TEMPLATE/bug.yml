@@ -1,0 +1,25 @@
+name: A bug
+description: Something does not work, or the check or a bench sheet is wrong.
+labels: [bug]
+body:
+  - type: textarea
+    attributes:
+      label: What happened
+      description: What you did, what you saw, and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: The board
+      description: Attach the board's `.wirebender.json` file (the board's menu, Download) if the problem shows on a board. A screenshot helps too.
+  - type: input
+    attributes:
+      label: Where
+      description: The address of the server (or "my own copy") and the WireBender version, if you know it.
+  - type: dropdown
+    attributes:
+      label: Board type
+      options: [Perfboard, Stripboard, Breadboard, Not about a board]
+  - type: markdown
+    attributes:
+      value: A security problem does not belong here. See the security policy.

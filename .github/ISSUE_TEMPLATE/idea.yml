@@ -1,0 +1,16 @@
+name: An idea
+description: A part, a board, a tool or a change you would like.
+labels: [idea]
+body:
+  - type: textarea
+    attributes:
+      label: What you are trying to build or do
+      description: The board or the job at the bench this would help with. A concrete case is worth more than a feature name.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: What would help
+  - type: textarea
+    attributes:
+      label: What you do today instead
