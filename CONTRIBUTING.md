@@ -6,7 +6,7 @@ a clear bug report, a board that shows the problem, and then code.
 ## Report a bug or suggest something
 
 [Open an issue](https://github.com/WireBenderNetOrg/wire-bender/issues/new/choose). For a bug,
-attach the board if you can (the board's menu → Download gives a `.wirebender.json` file) and
+attach the board if you can (in the board list, the board's menu → Board file gives a `.wirebender.json` file) and
 say what you expected. A security problem goes to the address in the
 [security policy](https://github.com/WireBenderNetOrg/wire-bender/blob/main/SECURITY.md), not
 to a public issue.

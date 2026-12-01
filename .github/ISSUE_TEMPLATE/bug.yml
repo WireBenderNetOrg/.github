@@ -11,7 +11,7 @@ body:
   - type: textarea
     attributes:
       label: The board
-      description: Attach the board's `.wirebender.json` file (the board's menu, Download) if the problem shows on a board. A screenshot helps too.
+      description: Attach the board's `.wirebender.json` file (in the board list: the board's menu, Board file) if the problem shows on a board. A screenshot helps too.
   - type: input
     attributes:
       label: Where
